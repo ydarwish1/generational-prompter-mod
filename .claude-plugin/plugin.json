@@ -1,0 +1,9 @@
+{
+  "name": "generational-prompter-mod",
+  "version": "0.2.0",
+  "description": "One bar above the prompt: context, 5-hour and 7-day usage, prompt cache, a Generational Prompter button (Versed look) that turns your messy draft into an expert prompt with pstack's reframe and sharpen (by Lauren Tan, MIT) and teaches you 3 expert words, and Compact. /ultra runs your next message at xhigh.",
+  "author": { "name": "Yusif Darwish" },
+  "license": "MIT",
+  "keywords": ["generational prompter", "prompt", "pstack", "reframe", "sharpen", "mod", "usage", "cache"],
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "generational-prompter-mod",
+  "description": "A Claude Code mod: one bar above the prompt with your usage and a Generational Prompter button",
+  "owner": { "name": "Yusif Darwish" },
+  "plugins": [
+    {
+      "name": "generational-prompter-mod",
+      "source": "./",
+      "description": "Context, prompt cache, 5-hour and 7-day limits, and a Generational Prompter button that turns your draft into an expert prompt and teaches you the words"
+    }
+  ]
+}
