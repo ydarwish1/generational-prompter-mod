@@ -22,16 +22,6 @@ Other ways, same result:
 
 - **In the Claude desktop app:** click **+** next to the prompt box, then **Plugins**, **Add marketplace**, type `ydarwish1/generational-prompter-mod`, then **Add plugin**.
 
-**This repository is private.** It installs only if your GitHub account was invited to it, and your computer can sign in to GitHub with git. If the install says it cannot find or clone the repository, run these two lines once, then install again:
-
-```bash
-gh auth login
-```
-
-```bash
-gh auth setup-git
-```
-
 You need Claude Code 2.1.287 or later, where mods load by default. You do **not** need pstack: the two skills it uses ship inside this repository, in `pstack/`.
 
 ### For an agent installing this for someone
@@ -39,17 +29,13 @@ You need Claude Code 2.1.287 or later, where mods load by default. You do **not*
 Run these in a shell, in order. Each line says what must be true before the next one.
 
 ```bash
-# 1. GitHub sign-in must work (the repository is private).
-gh auth status
-# 2. Let git use that sign-in, so Claude Code can clone the private repository.
-gh auth setup-git
-# 3. Add the marketplace and install the mod at user scope, in one step.
+# 1. Add the marketplace and install the mod at user scope, in one step.
 claude plugin install generational-prompter-mod --marketplace ydarwish1/generational-prompter-mod
-# 4. Check: the mod is listed and enabled.
+# 2. Check: the mod is listed and enabled.
 claude plugin list | grep generational-prompter-mod
 ```
 
-Then tell the person: "Start a new Claude Code session (or type `/reload-plugins`). The bar with the Generational Prompter button shows above the prompt box." If step 1 fails, ask the person to run `gh auth login` themselves (it needs their browser), then go on. If step 3 says the repository was not found, their GitHub account has no access yet: ask the owner for an invite.
+Then tell the person: "Start a new Claude Code session (or type `/reload-plugins`). The bar with the Generational Prompter button shows above the prompt box."
 
 To remove it: `claude plugin uninstall generational-prompter-mod@generational-prompter-mod`.
 
